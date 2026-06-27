@@ -29,6 +29,5 @@ Experience the power of unified AI today! No more jumping between tabs. 👇
 
 ---
 
-## 📄 Tags
-#HQSynapse #AIAggregator #LLMs #WebDevelopment #Firebase #OpenSource<img 
-                                                                      width="1080" height="1920" alt="WhatsApp Image 2026-06-26 at 9 05 24 PM" src="https://github.com/user-attachments/assets/81f4764e-4b35-4d2d-8ea1-1c380afe4935" />
+<img width="1600" height="787" alt="WhatsApp Image 2026-06-27 at 12 32 51 PM" src="https://github.com/user-attachments/assets/5c4d4981-303e-4c88-94aa-0d13e2a57fed" />
+
